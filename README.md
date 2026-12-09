@@ -1,6 +1,6 @@
 # Word2Vec (Skip-Gram vs CBOW) on the BBC News Corpus
 
-This repository contains NLP Assignment 1 for the BITS Pilani WILP M.Tech. AIML programme (Natural Language Processing, AIMLCZG530). It was submitted by Group 25: Hamza Aziz, Ashutosh Bhayde, Shalabh Vilas Khanzode, Gracy Winifred Menezes and Harikumar T.
+This repository contains NLP Assignment 1 for the BITS Pilani WILP M.Tech. AIML programme (Natural Language Processing, AIMLCZG530). It was submitted by Group 136: Hamza Aziz, Ashutosh Bhayde, Shalabh Vilas Khanzode, Gracy Winifred Menezes and Harikumar T.
 
 The project trains static word embeddings on [BBC Full Text Document Classification](https://www.kaggle.com/datasets/alfathterry/bbc-full-text-document-classification): 2,225 articles in 5 topics, of which 2,126 remain after removing duplicates. It uses gensim Word2Vec with **Skip-Gram and CBOW at context windows 2, 5 and 10**, and studies how the architecture and the window size change what the vectors encode.
 
@@ -8,8 +8,8 @@ The project trains static word embeddings on [BBC Full Text Document Classificat
 
 | File | What it is |
 |------|------------|
-| `NLP_Assignment1_Group25.ipynb` | The executed notebook: theory with worked numerical examples, code and an observation/inference section for every question |
-| `NLP_Assignment1_Group25.pdf` | A PDF export of the notebook, including all outputs |
+| `NLP_Assignment1_Group136.ipynb` | The executed notebook: theory with worked numerical examples, code and an observation/inference section for every question |
+| `NLP_Assignment1_Group136.pdf` | A PDF export of the notebook, including all outputs |
 | `requirements.txt` | The package versions used |
 
 ## Questions covered
@@ -32,7 +32,7 @@ The project trains static word embeddings on [BBC Full Text Document Classificat
 
 ```bash
 pip install -r requirements.txt
-PYTHONHASHSEED=42 jupyter notebook NLP_Assignment1_Group25.ipynb
+PYTHONHASHSEED=42 jupyter notebook NLP_Assignment1_Group136.ipynb
 ```
 
 On first run the notebook downloads the dataset with `kagglehub` into `data/`, which is git-ignored. Training is single-threaded with a fixed seed so results can be reproduced. Expect about 4 minutes on a CPU.
