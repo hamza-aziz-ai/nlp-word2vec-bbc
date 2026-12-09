@@ -8,8 +8,8 @@ The project trains static word embeddings on [BBC Full Text Document Classificat
 
 | File | What it is |
 |------|------------|
-| `word2vec_bbc.ipynb` | The executed notebook: theory with worked numerical examples, code and an observation/inference section for every question |
-| `word2vec_bbc.pdf` | A PDF export of the notebook, including all outputs |
+| `NLP_Assignment1_Group25.ipynb` | The executed notebook: theory with worked numerical examples, code and an observation/inference section for every question |
+| `NLP_Assignment1_Group25.pdf` | A PDF export of the notebook, including all outputs |
 | `requirements.txt` | The package versions used |
 
 ## Questions covered
@@ -32,7 +32,7 @@ The project trains static word embeddings on [BBC Full Text Document Classificat
 
 ```bash
 pip install -r requirements.txt
-PYTHONHASHSEED=42 jupyter notebook word2vec_bbc.ipynb
+PYTHONHASHSEED=42 jupyter notebook NLP_Assignment1_Group25.ipynb
 ```
 
 On first run the notebook downloads the dataset with `kagglehub` into `data/`, which is git-ignored. Training is single-threaded with a fixed seed so results can be reproduced. Expect about 4 minutes on a CPU.
